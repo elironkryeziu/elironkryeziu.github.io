@@ -1,6 +1,6 @@
 # elironkryeziu.github.io
 
-Personal resume site for **Eliron Kryeziu** — Back-end Developer.
+Personal resume site for **Eliron Kryeziu** — Software Engineer.
 
 🔗 Live: https://elironkryeziu.github.io
 
